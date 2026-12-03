@@ -1,7 +1,5 @@
 # Premier League Match Predictor
 
-Can a model built only from public match statistics predict Premier League results as well as the bookmakers?
-
 This project builds a machine learning pipeline on **12 seasons of Premier League data (2014/15 to 2025/26, 4,560 matches)** to predict whether a match ends in a home win, a draw or an away win. Its yardstick is the betting market: Bet365's pre-match odds are turned into probabilities, and the model has to beat them on two seasons it has never seen.
 
 > **Status:** in progress. Data cleaning and feature engineering are done. Model training and the comparison against the bookmaker benchmark come next.
